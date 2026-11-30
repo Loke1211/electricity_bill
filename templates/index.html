@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Electricity Bill</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Customer Bill details</h1>
+        <h3>Enter Bill Details</h3>
+        <form method="POST" class="form">
+
+            <label>Customer ID</label>
+            <input type="text" name="c_id" required>
+
+            <label>Customer Name</label>
+            <input type="text" name="c_name" required>
+
+            <label>How Many Units Consumed</label>
+            <input type="number" name="unit_c" min="0" step="1" required>
+
+            <button type="submit">Generate bill</button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>

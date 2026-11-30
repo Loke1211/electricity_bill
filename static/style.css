@@ -1,0 +1,82 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding:20px;
+}
+
+.container,.bill-container{
+    max-width: 400px;
+    margin: 40px auto;
+    padding: 20px 50px 20px 40px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+.container{
+    margin-top: 100px;
+}
+
+title{
+    text-align:center;
+    color:rgb(41, 41, 95)
+}
+
+input{
+    width:100%;
+    padding: 10px;
+    margin-top: 10px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+label{
+     display: block;
+    margin-top: 20px;
+    font-weight: bold;
+   
+}
+h1{
+    text-align:center;
+    color:rgb(41, 41, 95)
+    
+}
+h3{
+    color:rgb(27, 27, 64)
+}
+
+button{
+    background: #345995;
+    padding: 12px;
+    margin-top: 20px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    color: white;
+    font-size: 16px;
+    margin-left: 40%;
+}
+button:hover{
+    background: #1e3d59;
+}
+
+.bill-container h2{
+    text-align:center;
+    font-size: 20px;
+    color:rgb(216, 91, 91)
+    
+    
+}
+
+.bill-container a{
+    display:block;
+    text-align:center;
+    margin-top: 20px;
+ 
+}
+
+.bill-container p{
+    font-size:16px;
+    margin:18px 0;
+}
+    

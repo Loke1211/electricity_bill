@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Electricity Bill</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='style.css')}}">
+</head>
+
+<body>
+    <div class="bill-container">
+
+        <h1>Electricity Bill</h1>
+        <h3>Customer Details</h3>
+        <p>Customer ID:{{bill.c_id}}</p>
+        <p>Customer Name:{{bill.c_name}}</p>
+        <hr>
+        <h3>Bill Details</h3>
+        <p>Units Consumed:{{bill.unit_c}}</p>
+        <hr>
+        <p>First 100 unit charges:₹{{"%.2f"|format(bill.u_c1)}}</p>
+        <p>Next 100 unit charges:₹{{"%.2f"|format(bill.u_c2)}}</p>
+        <p>Remaining unit charges:₹{{"%.2f"|format(bill.u_c3)}}</p>
+        <hr>
+        <p>Total unit charges:₹{{"%.2f"|format(bill.t_u_c)}}</p>
+        <p>Fixed charges:₹{{"%.2f"|format(bill.f_charges)}}</p>
+        <p>Tax Amount:₹{{"%.2f"|format(bill.tax_c)}}</p>
+        <hr>
+        <h2>Final Electricity Bill :₹{{"%.2f"|format(bill.f_bill)}}</h2>
+
+        <button onclick="window.print()">Print Bill</button>
+        <a href="/">New Customer Bill</a>
+
+    </div>
+</body>
+
+</html>
